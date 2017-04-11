@@ -12,9 +12,9 @@ The uabc client will send you one of the following:
 
 |Command|Description|
 |-------|-----------|
-|init||
-|move||
-|opponent||
+|`init`||
+|`move`||
+|`opponent`||
 
 ## Responding
 
