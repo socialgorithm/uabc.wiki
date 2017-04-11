@@ -25,83 +25,83 @@ The only possible response at any given time is a move. If you answer out of pla
 
 # Example
 
-The following is a sample game from the point of view of player 1 (the server/player identifier is not part of the `uabc` input/output, it was added for clarity)
+The following is a sample game from the point of view of player 1 (the input/output identifiers were added for clarity)
 
 ```
-[server] init
-[server] waiting
-[server] opponent 0,0;2,2
-[player] 2,2;2,0
+[input] init
+[input] waiting
+[input] opponent 0,0;2,2
+[output] 2,2;2,0
 
-[server] opponent 2,0;2,0
-[player] 2,0;2,1
+[input] opponent 2,0;2,0
+[output] 2,0;2,1
 
-[server] opponent 2,1;2,1
-[player] 2,1;0,1
+[input] opponent 2,1;2,1
+[output] 2,1;0,1
 
-[server] opponent 0,1;1,0
-[player] 1,0;1,1
+[input] opponent 0,1;1,0
+[output] 1,0;1,1
 
-[server] opponent 1,1;0,1
-[player] 0,1;0,2
+[input] opponent 1,1;0,1
+[output] 0,1;0,2
 
-[server] opponent 0,2;1,2
-[player] 1,2;1,1
+[input] opponent 0,2;1,2
+[output] 1,2;1,1
 
-[server] opponent 1,1;1,2
-[player] 1,2;1,2
+[input] opponent 1,1;1,2
+[output] 1,2;1,2
 
-[server] opponent 1,2;2,1
-[player] 2,1;1,2
+[input] opponent 1,2;2,1
+[output] 2,1;1,2
 
-[server] opponent 1,2;1,0
-[player] 1,0;2,1
+[input] opponent 1,2;1,0
+[output] 1,0;2,1
 
-[server] opponent 2,1;2,0
-[player] 2,0;1,2
+[input] opponent 2,1;2,0
+[output] 2,0;1,2
 
-[server] opponent 1,2;2,2
-[player] 2,2;1,0
+[input] opponent 1,2;2,2
+[output] 2,2;1,0
 
-[server] opponent 1,0;1,0
-[player] 1,0;2,2
+[input] opponent 1,0;1,0
+[output] 1,0;2,2
 
-[server] opponent 2,2;1,1
-[player] 1,1;2,2
+[input] opponent 2,2;1,1
+[output] 1,1;2,2
 
-[server] opponent 2,2;1,2
-[player] 1,2;0,0
+[input] opponent 2,2;1,2
+[output] 1,2;0,0
 
-[server] opponent 0,0;0,1
-[player] 0,1;0,1
+[input] opponent 0,0;0,1
+[output] 0,1;0,1
 
-[server] opponent 0,1;1,2
-[player] 1,2;0,1
+[input] opponent 0,1;1,2
+[output] 1,2;0,1
 
-[server] opponent 0,1;2,2
-[player] 2,2;0,1
+[input] opponent 0,1;2,2
+[output] 2,2;0,1
 
-[server] opponent 0,1;2,1
-[player] 2,1;1,1
+[input] opponent 0,1;2,1
+[output] 2,1;1,1
 
-[server] opponent 1,1;0,2
-[player] 0,2;1,1
+[input] opponent 1,1;0,2
+[output] 0,2;1,1
 
-[server] opponent 1,1;1,1
-[player] 1,1;2,0
+[input] opponent 1,1;1,1
+[output] 1,1;2,0
 
-[server] opponent 2,0;1,1
-[player] 1,1;0,0
+[input] opponent 2,0;1,1
+[output] 1,1;0,0
 
-[server] opponent 0,0;1,2
-[player] 1,2;0,2
+[input] opponent 0,0;1,2
+[output] 1,2;0,2
 
-[server] opponent 0,2;1,0
-[player] 1,0;0,1
+[input] opponent 0,2;1,0
+[output] 1,0;0,1
 
-[server] opponent 0,1;2,0
-[player] 2,0;0,1
+[input] opponent 0,1;2,0
+[output] 2,0;0,1
 
-[server] opponent 0,0;1,1
-[player] 1,1;2,1
+[input] opponent 0,0;1,1
+[output] 1,1;2,1
 ```
