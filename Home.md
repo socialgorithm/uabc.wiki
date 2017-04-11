@@ -10,12 +10,12 @@ In order to write a player that can be executed by uabc, you will need to:
 
 The uabc client will send you one of the following:
 
-|Command|Description|
-|-------|-----------|
-|`init`|The server is telling you to start the game - choose any board and move that you want|
-|`waiting`|The server is telling you that the other player is not ready yet.|
-|`move`|Move request, since you can answer directly to an opponent move, this is usually not necessary|
-|`opponent x,y;x,y`|Sent after an opponent move, it contains their move data in the form `board.x, board.y; move.x, move.y`. After receiving this you can directly answer with your move|
+|Command|Expects response|Description|
+|-------|----------------|-----------|
+|`init`|No|The server is telling you to start the game - choose any board and move that you want|
+|`waiting`|No|The server is telling you that the other player is not ready yet.|
+|`move`|Yes|Move request, since you can answer directly to an opponent move, this is usually not necessary|
+|`opponent x,y;x,y`|Yes|Sent after an opponent move, it contains their move data in the form `board.x, board.y; move.x, move.y`. After receiving this you can directly answer with your move|
 
 ## Responding
 The only possible response at any given time is a move. If you answer out of place you will lose the game.
