@@ -1,1 +1,1 @@
-[Player Documentation](https://socialgorithm.org/ultimate-ttt-docs/sections/player/testing_locally.html)
+Go to the **[Player Documentation](https://socialgorithm.org/ultimate-ttt-docs/sections/player/testing_locally.html)** on the UTTT Documentation page.
